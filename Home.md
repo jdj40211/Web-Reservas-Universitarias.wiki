@@ -1,6 +1,6 @@
 Product Wiki
 
-##1. Introduction
+## 1. Introduction
 
 ###1.1 Purpose
 The purpose of this product is to reduce the time university students with busy schedules spend waiting in lines to resolve academic, financial, or other issues.
@@ -16,6 +16,7 @@ The product will be a web page accessible from any device with an internet conne
 ##Integrated Chatbot: A chatbot will be available to answer frequently asked questions and provide immediate assistance to students within the web platform
 ###1.3.3 User Characteristics
 The primary users will be university students from EAFIT University who have busy schedules and need a more efficient way to resolve their issues and questions.
+
 
 ###1.3.4 Limitations
 The product will initially be available only to EAFIT University students.
