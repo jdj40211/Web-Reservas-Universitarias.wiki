@@ -16,3 +16,6 @@ Pagina Alertas
 ### Esta pagina se emplea para recibir notificaciones acerca de el estado de la cita o el tiempo que falta para esta
 
 ## Testing Videos
+
+
+
