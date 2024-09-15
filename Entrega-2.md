@@ -16,11 +16,5 @@ Pagina Alertas
 ### Esta pagina se emplea para recibir notificaciones acerca de el estado de la cita o el tiempo que falta para esta
 
 ## Testing Videos
-<h2>Testing Videos</h2>
-
-<!-- Aquí agregas otro video de YouTube para pruebas -->
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" 
-frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 
 
