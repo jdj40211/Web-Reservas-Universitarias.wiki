@@ -16,9 +16,9 @@ Pagina Alertas
 ### Esta pagina se emplea para recibir notificaciones acerca de el estado de la cita o el tiempo que falta para esta
 
 ## Testing Videos
-###Test Video 1
+### Test Video 1
 https://www.youtube.com/watch?v=TLXzkDvPK1k
 
-###Test Video 2
+### Test Video 2
 https://youtube.com/shorts/eX4TJY9K7lY?feature=share
 
