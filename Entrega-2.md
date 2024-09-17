@@ -27,7 +27,7 @@ Diagramas
 ![IMG_1311](https://github.com/user-attachments/assets/dac2c9a7-7f37-4efa-a004-e54db71ede41)
 ![IMG_687678F4A7AD-1](https://github.com/user-attachments/assets/31f77f61-f780-44da-88b0-f5ae249e3a33)
 ![IMG_8CD8DEBF3D12-1](https://github.com/user-attachments/assets/bb3be580-6661-4144-a51a-5e30644e4295)
-##Video Explicación
+## Video Explicación
 https://youtu.be/GauInmtuWpM
 
 ## Project Management
