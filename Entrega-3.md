@@ -99,6 +99,8 @@ Sería conveniente empezar a realizar pequeñas sesiones de pruebas con usuarios
 ¿Qué deberíamos dejar de hacer?
 Se observó que algunos desarrolladores tienden a abordar historias de usuario de manera individual sin suficiente colaboración del equipo. Esto ha ocasionado cuellos de botella en la integración. Debemos evitar trabajar de manera aislada y fomentar más sesiones de revisión entre compañeros.
 
+https://github.com/users/jdj40211/projects/3/views/1
+
 
 
 
